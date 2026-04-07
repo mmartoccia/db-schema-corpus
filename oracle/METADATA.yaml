@@ -1,0 +1,14 @@
+system: Oracle EBS HRMS + PeopleSoft
+version: Various
+database_platform: Oracle
+description: >-
+  Oracle E-Business Suite HRMS PL/SQL packages, stored procedures, 
+  and views + PeopleSoft identity management scripts from Oracle's 
+  official docker-images repository.
+provenance: >-
+  github.com/oracle/docker-images (OracleIdentityGovernance samples)
+license: Proprietary (Oracle sample scripts — for reference only)
+tables_count: ~50+ tables/procedures across EBS + PeopleSoft
+domains: [HRMS, identity management, user provisioning, employee data]
+notes: These are Oracle-provided reference scripts for integration testing.
+  EBS full schemas are proprietary and require Oracle license.
