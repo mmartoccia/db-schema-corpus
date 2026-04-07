@@ -1,0 +1,12 @@
+system: Odoo
+version: "17.0"
+database_platform: PostgreSQL
+description: >-
+  Odoo core base data and neutralize SQL. Odoo is a modular ERP 
+  with 10,000+ tables at full deployment. This represents the 
+  core base model (~140 lines) for reference.
+provenance: Extracted from Odoo open source release (GPL-3.0)
+license: GPL-3.0
+tables_count: ~100 core tables in this excerpt
+domains: [base, res_users, ir_model, res_partner]
+notes: Full Odoo schema available at github.com/odoo/odoo — this is a core subset

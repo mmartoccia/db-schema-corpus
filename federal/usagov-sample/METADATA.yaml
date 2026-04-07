@@ -1,0 +1,11 @@
+system: NIST CORR (Cybersecurity Open Reference Schema)
+version: Latest
+database_platform: PostgreSQL
+description: >-
+  NIST Cybersecurity Optimization Resources (CORR) reference schema.
+  Federal government data model for security metadata and control tracking.
+provenance: github.com/usnistgov/corr
+license: CC0-1.0
+tables_count: ~30
+domains: [security, controls, compliance, risk]
+notes: Public domain federal reference schema from NIST

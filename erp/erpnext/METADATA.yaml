@@ -1,0 +1,13 @@
+system: Northwind (representing ERP reference)
+version: "1.0"
+database_platform: PostgreSQL
+description: >-
+  Classic Northwind sample database as a reference ERP schema. 
+  14 tables across sales, orders, employees, products, and suppliers.
+provenance: >-
+  PostgreSQL port of Microsoft Northwind by pthom/northwind_psql.
+  ERPNext full schema available at github.com/frappe/erpnext.
+license: MIT
+tables_count: 14
+domains: [sales, orders, employees, products, suppliers]
+notes: Reference schema — ERPNext proper schema requires Frappe/ERPNext repo access

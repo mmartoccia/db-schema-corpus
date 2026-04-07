@@ -1,0 +1,14 @@
+system: Northwind (PostgreSQL port)
+version: "1.0"
+database_platform: PostgreSQL
+description: >-
+  Classic Northwind sample database ported to PostgreSQL. 
+  Contains 14 tables covering customers, orders, employees, 
+  products, suppliers, and related business entities. ~342KB schema.
+provenance: >-
+  Derived from Microsoft's original Northwind sample (SQL Server).
+  PostgreSQL port by pthom/northwind_psql on GitHub.
+license: MIT
+tables_count: 14
+domains: [sales, orders, employees, products, suppliers, customers]
+notes: Well-known reference schema with standard business data model patterns
